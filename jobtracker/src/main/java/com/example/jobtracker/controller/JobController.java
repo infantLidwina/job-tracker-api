@@ -51,4 +51,12 @@ public String deleteJob(@PathVariable Long id) {
     jobRepository.deleteById(id);
     return "Job deleted successfully";
 }
+
+@GetMapping("/status/{applied}")
+public List<Job> getJobsByStatus(@PathVariable String status) {
+    return jobRepository.findAll()
+        .stream()
+        .filter(job -> job.getStatus().equalsIgnoreCase(status))
+        .toList();
+}
 }

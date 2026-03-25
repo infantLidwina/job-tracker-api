@@ -1,21 +1,27 @@
 # 🚀 Job Tracker API
 
-A Spring Boot backend project to track job applications with full CRUD operations.
+A backend REST API built using Spring Boot to manage and track job applications efficiently.
 
 ## ✨ Features
 
-* Add job applications
-* View all jobs
+* Add new job applications
+* View all job entries
 * Update job details
-* Delete job entries
+* Delete job records
 
 ## 🛠️ Tech Stack
 
-* Java
+* Java 21
 * Spring Boot
 * Spring Data JPA
 * H2 Database
 * Maven
+
+## 🧱 Architecture
+
+* Controller → Handles API requests
+* Repository → Handles database operations
+* Model → Represents data structure
 
 ## 🔗 API Endpoints
 
@@ -26,18 +32,29 @@ A Spring Boot backend project to track job applications with full CRUD operation
 | PUT    | /jobs/{id} | Update job   |
 | DELETE | /jobs/{id} | Delete job   |
 
-## ▶️ Run Project
+## ▶️ Run Locally
 
+```bash
 mvnw.cmd spring-boot:run
+```
 
-## 📌 Sample JSON
+## 📌 Sample Request
 
+```json
 {
-"companyName": "TCS",
-"role": "Software Engineer",
-"status": "Applied",
-"location": "Chennai"
+  "companyName": "Infosys",
+  "role": "Software Engineer",
+  "status": "Applied",
+  "location": "Bangalore"
 }
+```
+
+## 🚀 Future Improvements
+
+* Add authentication (JWT)
+* Connect MySQL database
+* Add frontend UI
 
 ## 👩‍💻 Author
-Infant Lidwina R
+
+Infant Lidwina
